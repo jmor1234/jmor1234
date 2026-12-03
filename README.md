@@ -4,7 +4,7 @@ I build production AI products for small companies, working directly with their 
 
 ### Prism
 
-Telehealth practice. Sole engineer since June 2024.
+Alternative, root-cause virtual health practice. Sole engineer since June 2024.
 
 - **Client health reports.** My system writes the report every Prism client receives as [part of their service](https://prism.miami/ourprocess). An agent researches as it writes and cites published papers it found through Exa. It cut turnaround from 1–3 hours to 6–10 minutes and cost from $75 to about $5 per report, which saved the practice over $14,000 on the first 200 alone. [Sample report](https://prism.miami/assets/prism-sample-report-pr2610.pdf)
 - **Analyze & Optimize.** A self-serve health report product with paying customers, built end to end: checkout, intake, an AI-written report, clinician review, and a chat agent grounded in the report. [Live product](https://www.analyzeandoptimize.io/reports/)
