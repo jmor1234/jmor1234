@@ -14,7 +14,7 @@ Alternative, root-cause virtual health practice. Sole engineer since June 2024.
 
 B2B SaaS that recovers closed-lost sales deals. Consultant and engineer since March 2025.
 
-- **AI buyer surveys.** Lead engineer on the ground-up rebuild of the survey product that supplies the buyer data the business depends on. It is now the company's only survey system.
+- **AI buyer surveys.** Lead engineer on the ground-up rebuild of the survey product that supplies the buyer data the business depends on. It replaced the old system in production.
 - **Company knowledge extraction.** Retrieves each new customer's website with Exa and extracts a structured company profile, so the AI interviewer knows the business before its first question. The first version used the Claude API's built-in web search and fetch tools and took 90–148 seconds with frequent timeouts. This one runs in under 30.
 - **Prospect research.** From only a company name, an agent searches Exa to qualify the company and find its decision-makers, then writes a sales-ready brief in 6 to 12 minutes. [Code](https://github.com/jmor1234/buyer_exp_research)
 
