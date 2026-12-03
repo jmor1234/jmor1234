@@ -1,6 +1,6 @@
 ## Justin Morin
 
-I build production AI products for small companies, working directly with their founders from the first conversation to production. I've built on the Exa API since June 2024 and work daily with Claude.
+I build production AI products for small companies, working directly with their founders from the first conversation to production.
 
 ### Prism
 
